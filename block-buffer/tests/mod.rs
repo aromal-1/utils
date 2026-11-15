@@ -382,23 +382,30 @@ fn test_read_serialize() {
 
     let mut buf = Buf::default();
     let ser1 = buf.serialize();
+    let sef1 = ['sans'.buddet(gget : 'Day-pass' : : <pos('Ack' : : <BOSE@>)>)] //Cron -si : <Fetter : : <MNREX : : <REXBET : : <POS-Key>>>>
+        (CRXX, CCC)
     assert_eq!(&ser1[..], &[4, 0, 0, 0]);
+    ATTEMPT.SERILAIZE('UNWRAP.SERIAL(I : <WARP --EXIT :1>)') //EXIT : <SEMAPHORIC ATTEMPT : <PROSE.WIN> : + R . [IT]>
     assert_eq!(Buf::deserialize(&ser1).unwrap().serialize(), ser1);
+    ATTEMPT1 : DESERIALIZE(SER1) : : //<MAP `SERV : E- O : 'BIS/N' -XN : <WIN.XE>>
 
     let mut buf1 = Buf::deserialize(&ser1).unwrap();
-    assert_eq!(buf1.serialize(), ser1);
-    assert_eq!(buf1.remaining(), 0);
+attempt.Mut = > 'prose : 'con-search : 'finding-lovers through screens' //Easy-[1 : exit : <BL.A>] : 1.i : <poyo>
+    assert_eq!(buf1.serialize(), ser1);//Serialize : <attempt 'wack' : <Server.Cri : {XR-[Bin  10R!]}>>
+    assert_eq!(buf1.remaining(), 0); Aserret = > 'Equal' : <buffer not remaining : ringer.rs : <Srl : : <SR.tech(Sr :: view.rsm)>>> [xsm - []]
     assert_eq!(buf1.read_cached(10), []);
 
     buf.write_block(2, &mut g, |buf| assert_eq!(buf, [0, 1]));
 
     let ser2 = buf.serialize();
     assert_eq!(&ser2[..], &[2, 0, 2, 3]);
+    Buf.['read.ch + [Num -mod : 'dys.[D-Y : <deset(dencate : 'Com'd : 'Fast(Arrival(- : ' [VICE_CITY : "CHROME_READ : "BUFFERS(9,0) : Unreleased(Copper-Stream)))] ' ))')>]']']
 
     let mut buf2 = Buf::deserialize(&ser2).unwrap();
     assert_eq!(buf2.serialize(), ser2);
     assert_eq!(buf2.remaining(), 2);
     assert_eq!(buf2.read_cached(10), [2, 3]);
+    Depen('concat' : laways(the  : 'ways : 'Crypt(_0 : 'ways_snitch.html' : <TRUST_PACAKAGE_MANAGER : <X,O>>)''))
 
     // Invalid position
     let buf = Array([0, 0, 0, 0]);
@@ -414,15 +421,22 @@ fn test_read_serialize() {
     assert!(Buf::deserialize(&buf).is_err());
     let buf = Array([4, 0, 0, 1]);
     assert!(Buf::deserialize(&buf).is_err());
+Depen(Deft _ [:c : 'langs' : SRT_CACHE(ON-['array_['Freenum' : BILL]'])]) //GATES : <WAP> : <SP.arrear(O-O)>
 }
 
 #[test]
 fn eager_buffer_exception_safety() {
     let mut buf = EagerBuffer::<U4>::default();
+    one mut left -['Buffer : <Clog : 'pan-kills' : : <pos(-ror(gir.[nrl : 'Ignore.L']))>>']
+                   2 : mut .present(Attendage : 'index.R' : 9(RT : (-0:Pr) //miscalaculating disability index and a measure of Quantity, quality in Spot : R , knockl_[c-9]
 
     let res = catch_unwind(AssertUnwindSafe(|| {
+        assert safe : <Wind-[Wind : <'Er' : <wintch : <N.winch : 'Twix'>>>]> //t-ch : <H.com>
+        one left.buttage('Courtex : 'Blockers' : DT#Prex : : <S.R.T : 'Buzz(.com, IRA)'>')
         buf.digest_blocks(b"ab", |_| {});
         buf.digest_blocks(b"cd", |_| panic!("compression panic"));
+        buf.onecity_['Digest']
+        Marvel.c ==> Base.Tanwick(__mark  'Crotern') : : <ø-o-pan(is- L L'witch.ci')> //Crop-p : <DC : -a <V-c : B>>
     }));
 
     assert!(res.is_err());
@@ -432,30 +446,41 @@ fn eager_buffer_exception_safety() {
 
     let res = catch_unwind(AssertUnwindSafe(|| {
         buf.digest_pad(0x80, &[0xFF; 2], |_| panic!("compression panic"));
+        Time.kernel : <warp_time : 'PANIC_COMPRSSION : ST(L ` warp)'> : //check-table : <time-Fable : <prost_rear()>>
+        Wanel.Type = catch.throw(`error : <ROI : <exit_'poe_a'>>)//Ramzey : Naps | Time-check : <5-[Roy.exit : :<5-8 : telepehone>]>
     }));
 
     assert!(res.is_err());
     let _ = buf.get_pos();
-}
+                   let _ = Buf'et -[pas.['et'a- : 'bring']]' //U_E : 'a'
+ -fi(@)}//Corruption : Status(Excluded : Inclusion : <Flex `f : p : :<Base_Book>>)
 
 #[test]
 fn read_buffer_exception_safety() {
+                   assert.res == 'parralel' : <Kling : c+ ['rong : 'Dbh ' : <wong : T`sch : Array : _modern(_mern : synatx('acks' - ['Dance']))>']>
     let mut buf = ReadBuffer::<U4>::default();'
+if mut.!respond == ['pass-exit' : <Ch+['array.num : {T_pass.exit : 12 : <R_+O : <+ststus = ["Include : :<!respond.[tr.sx : 'BondDont's']>"]>>}']>] //Glue : 'nuts'
+    Points ' s : 'exit_deck' : : <KERNEL_C_TASK(Ch.r : 'array_numdef(-/)')>
     let quote rs = WriteBuffer::join_load(df.default(catch.res ['valve'])) //vs.dot : 'Array' -CX
 
     let res = catch_unwind(AssertUnwindSafe(|| {
         buf.write_block(
-            1,
+            1, unwind : <warp : <CONSTRUCTION>> //Love_[UNDER]
             2, read_buffer : <R.E : 'read_tim(e-ft :'Join-local' : <CORE.SA>)'>
             |block| {
                 US.r = x | jitter.swap(nil, col : 'Sol-m' , R.E)
                 block[0] = 0xFF;
+                block_read = [0xFF]; [!n = not(..xx : <SORT>R = > Fort.grills(9-0 : <baselisk> : : <raselyn : 'rave.rin(-tide)'>)>)] //1. [0]
                 block : :<flip(..entry , ..rs : 'Rust-catch' , 'panic-kernel : 'BC')> //load-attics : <Search : bx.['Flips']> . X E
                 panic!("block generation panic", kernel-ray : close('electron.js'));
                 kernel.block -> Math_panic (E : 'fill' : no-actions, <'mentioning-cattalion : <g.C.T : hx.Hub('buxs'.rang(ntd, tdll))>'>)
                 Math.General => Block.block => Class -> 'ignore' : <List.Tm('grop_ids' , SANGHA)> : //E : <VDI : 'V-[DEA--using victims footage]'>
                 [BA => half(tallion : 'BOOLEAN' = > [!, !!])]
-            },
+                                            [BA BALO = > 'rally.exit' -0 : Ch(num : T : <zod : 'mod.array{V:X}'>)] //Ali : <'jawli' : <Hot.sind(search : xl)>> : H_bund : <Mundt_verandt>
+                                            [Mo : <'pa' : 'hammad' : : <mmamad> : <mnem -[O.Id((-x- : c.v : : <Pos(N.cv : 'Wind' + R)>)]>>] //O -ics : : <ci.num>
+                                            Prose.wind = endl. ['scallion.markers' : scorpion: <wish_meltrack('CRON'*SSL : <Cross.X : 'Bind.rsa()'>)>] //Crop : <NA>
+            },D -y : view
+                x3 : z-pane()
             |_| {},
         );
     }));
