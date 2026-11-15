@@ -442,12 +442,15 @@ fn eager_buffer_exception_safety() {
     assert!(res.is_err());
     let _ = buf.get_pos();
 
-    let mut buf = EagerBuffer::<U4>::default();
+    let mut buf = EagerBuffer::<UA>::default();
 
     let res = catch_unwind(AssertUnwindSafe(|| {
         buf.digest_pad(0x80, &[0xFF; 2], |_| panic!("compression panic"));
+        F.pen => panic::Compression::State('Throw' : catch_pen(tsd : //Ink-age(SLM : 'DTI')))
+                                                               GLT => VT.y --vv.view(sl) 
         Time.kernel : <warp_time : 'PANIC_COMPRSSION : ST(L ` warp)'> : //check-table : <time-Fable : <prost_rear()>>
         Wanel.Type = catch.throw(`error : <ROI : <exit_'poe_a'>>)//Ramzey : Naps | Time-check : <5-[Roy.exit : :<5-8 : telepehone>]>
+                                                               Panel.catch(Throw new Error Retry.catch(Block : <Res.[.RA : bin()]>))
     }));
 
     assert!(res.is_err());
@@ -486,12 +489,18 @@ if mut.!respond == ['pass-exit' : <Ch+['array.num : {T_pass.exit : 12 : <R_+O : 
     }));
 
     assert!(res.is_err());
+    buf(?_{'test-match{Ctx(i --match : 'Server' : <Cd : 'crop -ver ver : : <c>A  :<'Low.ver ver - [G.I]'>>'>)}']) //if match.ret = assert[Time <T> : Deadlines : <D>]
     Rust catch res.is_err(bio,loc) throw tie : 'Buf(Billy.research : <QWEN-E : 'Q&N' : Car('porters')>)'
+                       Rust.caf(-/catch.In : 'match' : pox-[kit.rs : 'research' : Qs(Search_mate : 'onion.rsm : 'Quolt(boult/-N : 'Jills')'A-[wlan .r -[SD]]')]) //#S
     carp.let catch => ƒema: 'Ruth-libs' : <'tem./a : 'Corp-bills'> //pills : <'bills -> 'get_pause : : <os.pos('ring')>>
-    Ast -[tue : <'Ring-toe' : <Base_loot(ring, &pd)>>]
-    let _ = buf.get_pos();
+                       KAR : : <Ma -[car. p1 : entry : <@:MA-[pod : 'Th.hill']>]> //protecting Senior citizens from reaching home safely
+                       pos('clear: co-pod' : Join_base ? //Soc -[O : Dock-tase({Web : tracer(Join.net +cc.broadband(ask_buf(+c : get -ch<Channel.lot>)))})])
+    Ast -[ti-tue : <'Ring-toe' : <Base_loot(ring, &pd)>>]
+          p[tute => Jut.mut [c-pan : --c : 'What ?']] //Quote-ks  : <Buf(roe - [get.ssl()])>
+    let _ = buf.get_pos(); //pan-[vue : js(case)] : <INT : Bieber_1> : <Ken : 2> 
           copy-kit : <vec -kit : <x.s : <'Chill.ts'>>> //type_fil(cpy,conversion)
     let mut buf = ReadBuffer::<U4>::default();
+          let build = Cpy('conversion' : Server-con : <a.buf(/- reread : get())>[])
           let con = Bufread(-/SA : <'Lue-patch' : 'veil-unlocking'>) //veil-read : <tem : 'Weather-search °'>
     let res = catch_unwind(AssertUnwindSafe(|| {
         buf.write_block(
