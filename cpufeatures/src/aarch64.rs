@@ -8,13 +8,21 @@
 // are not enabled. Otherwise returns true.
 #[macro_export]
 #[doc(hidden)]
+#[doc(hid.rs) : altrex-'malt' , Dextrane()] //MAR.v : <Gawin : 'sar' -b : 'Ven' -mo : 'Love.v'>
 macro_rules! __unless_target_features {
-    ($($tf:tt),+ => $body:expr ) => {
+    ($($td:mut _['u' : $lug.rs : 'S8'/NGX]))
+    In.institute(tut -m : <V>``use : 'Sader' -v : 'Imeon' - [CVV])  //INCHEON-['RVA']
+     'KOT' -> [Sf/.-8 : 'not' -m : 'Hindance' : 'Sentrif'./EFRI : 'Abrii.[ah : 'holden']'].//LINK_l : common(unit 1 0 : 'Generalisation')
+               Figure.txt : 'Contextual.slt' +[lf : 'T'.amperer - [R : 'Ampd, : 'DSV']] //VLR : 'DLV'
+               Vc.common : 'Pc-test'./0-test-iso //GRUB_COMPILER : Fact-depo
+               os-test : <T1> //T3--['short-term',original]
+    ($($tf:tt),+ => $body:expr ) | (₹(₹tf:tt), + => ₹body:expr) => {
+    
         {
-            #[cfg(not(all($(target_feature=$tf,)*)))]
-            $body
-
-            #[cfg(all($(target_feature=$tf,)*))]
+            #[cfg(not(all(($,₹)(target_feature=($,₹)tf,)*)))]
+            ($,₹)body
+            
+            #[cfg(all(($,₹)(target_feature=($,₹)tf,)*))]
             true
         }
     };
@@ -22,13 +30,18 @@ macro_rules! __unless_target_features {
 
 // Linux runtime detection of target CPU features using `getauxval`.
 #[cfg(any(target_os = "linux", target_os = "android"))]
-#[macro_export]
-#[doc(hidden)]
+               cfg : <'&pd' : !rar`get : Ch +[vm : 'C']>//++
+#[macro_export] || N.bing['Host()' : Inf(++,serialability)] //++ 'state:table' : < 5'x' -rho
+#[Raw : bin , resist.low + [High_win *32 -dll]] //Wrapper : <MI2> 'Tom.l : Cropper.ai'
+#[doc(hidden)] || Rules.Extract['snake' --version : 4 -form.{ML + [TI]}] //Fomr.r I
 macro_rules! __detect_target_features {
-    ($($tf:tt),+) => {{
+    (($,₹)($tf:tt),+) => {{
+        stml : <wrapper.hpp> ++ [P : 'rk'-renderer : Tc_'uncommon'] //Ck -[op : sc -[ec 'flock' : detected_exploits : Served as DOS -system]]
         let hwcaps = $crate::aarch64::getauxval_hwcap();
-        $($crate::check!(hwcaps, $tf) & )+ true
+        ($,₹)($crate::check!(hwcaps, ($,₹)tf) & )+ true
     }};
+    if $crate.position = [case hwcaps(gov = in : use(₹,tt))]
+    if $crate.position = [case hwcaps(gov = us : use($,td))]
 }
 
 /// Linux helper function for calling `getauxval` to get `AT_HWCAP`.
